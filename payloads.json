@@ -24,31 +24,6 @@
     "checksum": "bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c"
   },
   {
-    "name": "CheatRunner",
-    "filename": "CheatRunner_v0.18.1.elf",
-    "url": "https://github.com/mpaterakis/ps5-payloads-mirror/releases/download/payloads-mirror/CheatRunner_v0.18.1.elf",
-    "source": "https://github.com/notmaj0r/CheatRunner/releases",
-    "source_direct": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
-    "description": "CheatRunner is a Cheat Trainer for PS5.",
-    "last_update": "2026-11-03",
-    "version": "v0.18.1",
-    "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
-    "include_prerelease": "true"
-  },
-  {
-    "name": "ps-patch-system",
-    "filename": "ps-patch-system_38108724867.elf",
-    "url": "https://github.com/mpaterakis/ps5-payloads-mirror/releases/download/payloads-mirror/ps-patch-system_38108724867.elf",
-    "source": "https://github.com/illusionyy/ps-patch-system/releases",
-    "source_direct": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
-    "asset_pattern": "loader-prospero",
-    "description": "App patching system for PS4/PS5",
-    "last_update": "2026-10-11",
-    "version": "38108724867",
-    "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
-    "include_prerelease": "true"
-  },
-  {
     "name": "np-fake-signin",
     "filename": "np-fake-signin_v1.4.elf",
     "url": "https://github.com/mpaterakis/ps5-payloads-mirror/releases/download/payloads-mirror/np-fake-signin_v1.4.elf",
