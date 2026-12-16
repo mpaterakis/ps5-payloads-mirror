@@ -1,5 +1,17 @@
 [
   {
+    "name": "kstuff-ng",
+    "filename": "kstuff-ng_v1.05.elf",
+    "url": "https://github.com/mpaterakis/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.05.elf",
+    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+    "asset_pattern": "kstuff",
+    "description": "Kstuff New Generation",
+    "last_update": "2026-12-16",
+    "version": "v1.05",
+    "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
+  },
+  {
     "name": "ps5upload",
     "filename": "ps5upload_v13.1.38.elf",
     "url": "https://github.com/mpaterakis/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.38.elf",
@@ -10,18 +22,6 @@
     "last_update": "2026-12-14",
     "version": "v13.1.38",
     "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720"
-  },
-  {
-    "name": "kstuff-ng",
-    "filename": "kstuff-ng_v1.04.elf",
-    "url": "https://github.com/mpaterakis/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.04.elf",
-    "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-    "asset_pattern": "kstuff",
-    "description": "Kstuff New Generation",
-    "last_update": "2026-12-04",
-    "version": "v1.04",
-    "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00"
   },
   {
     "name": "np-fake-signin",
