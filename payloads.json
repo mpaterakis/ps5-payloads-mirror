@@ -36,12 +36,12 @@
     "checksum": "0cf13e1ed87b57ffa4fdcfca5d9afe1572be29b4f632677cedf17657a972d750"
   },
   {
-    "name": "kstuff-ng-14.xx",
+    "name": "kstuff-ng-14xx",
     "filename": "",
     "url": "",
     "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-    "source_direct": "f",
-    "asset_pattern": "kstuff-14.xx",
+    "source_direct": "",
+    "asset_pattern": "kstuff-14xx",
     "description": "Kstuff New Generation (14.xx)",
     "last_update": "",
     "version": "",
